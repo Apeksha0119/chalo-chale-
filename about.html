@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get to know ChaloChale and our love for thoughtful travel across India.">
+    <title>About Us | ChaloChale</title>
+    <script src="https://kit.fontawesome.com/e4fda8796b.js" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <style>
+        :root {
+            --ink: #172d3a;
+            --muted: #647783;
+            --teal: #087f8c;
+            --pale: #f4f8f8;
+        }
+
+        body {
+            color: var(--ink);
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        }
+
+        .navbar {
+            background: #fff;
+            box-shadow: 0 2px 18px rgba(23, 45, 58, 0.08);
+        }
+
+        .navbar-brand {
+            color: var(--ink);
+            font-size: 1.35rem;
+            letter-spacing: -0.04em;
+        }
+
+        .brand-mark {
+            color: var(--teal);
+        }
+
+        .navbar .nav-link {
+            color: #536873;
+            font-weight: 500;
+            padding-left: 1rem !important;
+            padding-right: 1rem !important;
+        }
+
+        .navbar .nav-link:hover,
+        .navbar .nav-link.active {
+            color: var(--teal);
+        }
+
+        .btn-teal {
+            background: var(--teal);
+            border-color: var(--teal);
+            color: #fff;
+        }
+
+        .btn-teal:hover {
+            background: #066b76;
+            border-color: #066b76;
+            color: #fff;
+        }
+
+        .about-hero {
+            min-height: 390px;
+            display: flex;
+            align-items: center;
+            color: #fff;
+            background:
+                linear-gradient(90deg, rgba(10, 31, 42, 0.8), rgba(10, 31, 42, 0.2)),
+                url("assets/images/pexels-trvlust-5409751.jpg") center 48% / cover;
+        }
+
+        .hero-copy {
+            max-width: 650px;
+        }
+
+        .eyebrow {
+            color: #48c2c5;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+
+        .about-hero h1 {
+            max-width: 620px;
+            font-size: clamp(2.6rem, 6vw, 4.5rem);
+            font-weight: 750;
+            letter-spacing: -0.055em;
+            line-height: 1.05;
+        }
+
+        .about-hero p {
+            max-width: 520px;
+            color: rgba(255, 255, 255, 0.86);
+            font-size: 1.08rem;
+        }
+
+        .section-kicker {
+            color: var(--teal);
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        .section-heading {
+            font-weight: 750;
+            letter-spacing: -0.04em;
+        }
+
+        .section-copy {
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
+        .story-image {
+            width: 100%;
+            min-height: 350px;
+            height: 100%;
+            border-radius: 1rem;
+            object-fit: cover;
+        }
+
+        .value-section {
+            background: var(--pale);
+        }
+
+        .value-card {
+            height: 100%;
+            padding: 1.6rem;
+            border: 1px solid #e6eeee;
+            border-radius: 1rem;
+            background: #fff;
+        }
+
+        .value-icon {
+            display: inline-flex;
+            width: 3rem;
+            height: 3rem;
+            align-items: center;
+            justify-content: center;
+            border-radius: 0.9rem;
+            background: #e8f5f4;
+            color: var(--teal);
+            font-size: 1.2rem;
+        }
+
+        .value-card h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .value-card p {
+            color: var(--muted);
+            font-size: 0.94rem;
+            line-height: 1.7;
+        }
+
+        .about-cta {
+            background: #e8f5f4;
+        }
+
+        footer {
+            background: #142a36;
+            color: rgba(255, 255, 255, 0.72);
+        }
+
+        footer a {
+            color: rgba(255, 255, 255, 0.78);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #fff;
+        }
+
+        .footer-heading {
+            color: #fff;
+            font-size: 0.95rem;
+            font-weight: 700;
+        }
+
+        .social-link {
+            display: inline-flex;
+            width: 2.25rem;
+            height: 2.25rem;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg sticky-top" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">
+                    <i class="fa-solid fa-plane-departure brand-mark me-2" aria-hidden="true"></i>ChaloChale
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavigation">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="destination.html">Destinations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="package.html">Packages</a></li>
+                        <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                        <li class="nav-item"><a class="nav-link" href="conatct.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">About</a></li>
+                    </ul>
+                    <a href="booking.html" class="btn btn-teal rounded-pill px-4 ms-lg-3 mt-3 mt-lg-0">Plan a trip</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-hero">
+            <div class="container py-5">
+                <div class="hero-copy">
+                    <span class="eyebrow">A little about us</span>
+                    <h1 class="mt-3 mb-3">Travel brings us closer to the world.</h1>
+                    <p class="mb-0">We’re here to make discovering India feel personal, inspiring, and easy to plan.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container py-lg-4">
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-6">
+                        <img src="assets/images/pexels-nikunj-khorava-1264875-37613801.jpg" alt="A peaceful landscape waiting to be explored" class="story-image" loading="lazy">
+                    </div>
+                    <div class="col-lg-6">
+                        <span class="section-kicker">Our story</span>
+                        <h2 class="section-heading display-6 mt-2 mb-3">Every great journey starts with a little curiosity.</h2>
+                        <p class="section-copy">ChaloChale is built around a simple idea: travel is about more than reaching a destination. It’s the new flavours, the unexpected conversations, and the places that stay with you long after you return.</p>
+                        <p class="section-copy mb-0">We bring inspiration and trip planning together so you can spend less time figuring out where to begin, and more time looking forward to what’s ahead.</p>
+                        <a href="destination.html" class="btn btn-teal rounded-pill px-4 mt-4">Find your destination <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="value-section py-5">
+            <div class="container py-lg-4">
+                <div class="text-center mb-4 mb-lg-5">
+                    <span class="section-kicker">What matters to us</span>
+                    <h2 class="section-heading display-6 mt-2 mb-2">A better way to explore</h2>
+                    <p class="section-copy mx-auto mb-0" style="max-width: 580px;">Good travel starts with thoughtful choices and room to make the journey your own.</p>
+                </div>
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col">
+                        <article class="value-card">
+                            <span class="value-icon mb-3"><i class="fa-solid fa-compass" aria-hidden="true"></i></span>
+                            <h3>Go beyond the obvious</h3>
+                            <p class="mb-0">Find inspiration for iconic sights and quieter corners that give every trip its own character.</p>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="value-card">
+                            <span class="value-icon mb-3"><i class="fa-solid fa-heart" aria-hidden="true"></i></span>
+                            <h3>Travel with intention</h3>
+                            <p class="mb-0">Make space for local culture, meaningful moments, and experiences worth remembering.</p>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="value-card">
+                            <span class="value-icon mb-3"><i class="fa-solid fa-route" aria-hidden="true"></i></span>
+                            <h3>Keep planning simple</h3>
+                            <p class="mb-0">Bring ideas together in one place and shape a trip that feels right for you.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-cta py-5">
+            <div class="container py-lg-3 d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-4">
+                <div>
+                    <span class="section-kicker">Let’s get going</span>
+                    <h2 class="section-heading h3 mt-2 mb-2">Your next story is out there.</h2>
+                    <p class="section-copy mb-0">Take a look around and start dreaming up your next escape.</p>
+                </div>
+                <a href="destination.html" class="btn btn-teal rounded-pill px-4 py-2 align-self-lg-center">Explore destinations <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4 pb-4">
+                <div class="col-lg-5 col-md-6">
+                    <a class="navbar-brand text-white fw-bold" href="index.html">
+                        <i class="fa-solid fa-plane-departure brand-mark me-2" aria-hidden="true"></i>ChaloChale
+                    </a>
+                    <p class="mt-3 mb-0 pe-lg-5">Thoughtful journeys, unforgettable places, and a little more wonder in every mile.</p>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h2 class="footer-heading">Explore</h2>
+                    <ul class="list-unstyled d-grid gap-2 mb-0">
+                        <li><a href="destination.html">Destinations</a></li>
+                        <li><a href="package.html">Packages</a></li>
+                        <li><a href="booking.html">Book a trip</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h2 class="footer-heading">ChaloChale</h2>
+                    <ul class="list-unstyled d-grid gap-2 mb-0">
+                        <li><a href="about.html">About us</a></li>
+                        <li><a href="conatct.html">Contact us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h2 class="footer-heading">Follow the journey</h2>
+                    <div class="d-flex gap-2">
+                        <a class="social-link" href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                        <a class="social-link" href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                        <a class="social-link" href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-top border-light border-opacity-25 pt-3 d-flex flex-column flex-sm-row justify-content-between gap-2 small">
+                <span>&copy; 2026 ChaloChale. All rights reserved.</span>
+                <span>Made for curious travellers.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover unforgettable destinations across India with ChaloChale.">
+    <title>Destinations | ChaloChale</title>
+    <script src="https://kit.fontawesome.com/e4fda8796b.js" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <style>
+        :root {
+            --ink: #172d3a;
+            --muted: #647783;
+            --teal: #087f8c;
+            --pale: #f4f8f8;
+        }
+
+        body {
+            color: var(--ink);
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        }
+
+        .navbar {
+            background: #fff;
+            box-shadow: 0 2px 18px rgba(23, 45, 58, 0.08);
+        }
+
+        .navbar-brand {
+            color: var(--ink);
+            font-size: 1.35rem;
+            letter-spacing: -0.04em;
+        }
+
+        .brand-mark {
+            color: var(--teal);
+        }
+
+        .navbar .nav-link {
+            color: #536873;
+            font-weight: 500;
+            padding-left: 1rem !important;
+            padding-right: 1rem !important;
+        }
+
+        .navbar .nav-link:hover,
+        .navbar .nav-link.active {
+            color: var(--teal);
+        }
+
+        .btn-teal {
+            background: var(--teal);
+            border-color: var(--teal);
+            color: #fff;
+        }
+
+        .btn-teal:hover {
+            background: #066b76;
+            border-color: #066b76;
+            color: #fff;
+        }
+
+        .destination-hero {
+            min-height: 430px;
+            display: flex;
+            align-items: center;
+            color: #fff;
+            background:
+                linear-gradient(90deg, rgba(10, 31, 42, 0.78), rgba(10, 31, 42, 0.17)),
+                url("assets/images/pexels-trvlust-5409751.jpg") center 48% / cover;
+        }
+
+        .hero-copy {
+            max-width: 650px;
+        }
+
+        .eyebrow {
+            color: #48c2c5;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+
+        .destination-hero h1 {
+            max-width: 620px;
+            font-size: clamp(2.6rem, 6vw, 4.5rem);
+            font-weight: 750;
+            letter-spacing: -0.055em;
+            line-height: 1.05;
+        }
+
+        .destination-hero p {
+            max-width: 520px;
+            color: rgba(255, 255, 255, 0.86);
+            font-size: 1.08rem;
+        }
+
+        .section-kicker {
+            color: var(--teal);
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        .section-heading {
+            font-weight: 750;
+            letter-spacing: -0.04em;
+        }
+
+        .section-intro {
+            color: var(--muted);
+            max-width: 580px;
+        }
+
+        .destination-card {
+            overflow: hidden;
+            border: 0;
+            border-radius: 1rem;
+            box-shadow: 0 10px 32px rgba(23, 45, 58, 0.08);
+            transition: transform 180ms ease, box-shadow 180ms ease;
+        }
+
+        .destination-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 16px 38px rgba(23, 45, 58, 0.14);
+        }
+
+        .destination-card img {
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .destination-card .card-body {
+            padding: 1.35rem;
+        }
+
+        .destination-card h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .destination-card p {
+            color: var(--muted);
+            font-size: 0.93rem;
+        }
+
+        .destination-type {
+            color: var(--teal);
+            font-size: 0.73rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .explore-link {
+            color: var(--teal);
+            font-size: 0.9rem;
+            font-weight: 650;
+            text-decoration: none;
+        }
+
+        .explore-link:hover {
+            color: #055e67;
+        }
+
+        .trip-cta {
+            background: var(--pale);
+        }
+
+        footer {
+            background: #142a36;
+            color: rgba(255, 255, 255, 0.72);
+        }
+
+        footer a {
+            color: rgba(255, 255, 255, 0.78);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #fff;
+        }
+
+        .footer-heading {
+            color: #fff;
+            font-size: 0.95rem;
+            font-weight: 700;
+        }
+
+        .social-link {
+            display: inline-flex;
+            width: 2.25rem;
+            height: 2.25rem;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg sticky-top" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">
+                    <i class="fa-solid fa-plane-departure brand-mark me-2" aria-hidden="true"></i>ChaloChale
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavigation">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="destination.html">Destinations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="package.html">Packages</a></li>
+                        <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                        <li class="nav-item"><a class="nav-link" href="conatct.html">Contact</a></li>
+                    </ul>
+                    <a href="booking.html" class="btn btn-teal rounded-pill px-4 ms-lg-3 mt-3 mt-lg-0">Plan a trip</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="destination-hero">
+            <div class="container py-5">
+                <div class="hero-copy">
+                    <span class="eyebrow">The journey starts here</span>
+                    <h1 class="mt-3 mb-3">Find a place that feels like a story.</h1>
+                    <p class="mb-4">From colourful old cities to quiet mountain escapes, discover the places that make India unforgettable.</p>
+                    <a href="#destinations" class="btn btn-light rounded-pill px-4 py-2 fw-semibold">Explore destinations <i class="fa-solid fa-arrow-down ms-2" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5" id="destinations">
+            <div class="container py-lg-4">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4 mb-lg-5">
+                    <div>
+                        <span class="section-kicker">Made for your next getaway</span>
+                        <h2 class="section-heading display-6 mt-2 mb-2">Explore popular destinations</h2>
+                        <p class="section-intro mb-0">A little inspiration for wherever you want to go next.</p>
+                    </div>
+                    <a href="package.html" class="explore-link">View travel packages <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <article class="card destination-card h-100">
+                            <img src="assets/images/pexels-jaspal-khalsa-1550889-30400355.jpg" class="card-img-top" alt="Mountain and lakeside scenery in Maharashtra" loading="lazy">
+                            <div class="card-body d-flex flex-column">
+                                <span class="destination-type">Coast &amp; countryside</span>
+                                <h3 class="mt-2 mb-2">Maharashtra</h3>
+                                <p>Mix lively city days with Western Ghats trails, historic forts, and a beautiful stretch of coastline.</p>
+                                <a href="booking.html" class="explore-link mt-auto pt-2">Explore Maharashtra <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card destination-card h-100">
+                            <img src="assets/images/pexels-muhammed-shasal-a-v-469318555-35077286.jpg" class="card-img-top" alt="Historic architecture in Jaipur" loading="lazy">
+                            <div class="card-body d-flex flex-column">
+                                <span class="destination-type">Culture &amp; heritage</span>
+                                <h3 class="mt-2 mb-2">Jaipur</h3>
+                                <p>Wander through rose-coloured streets, grand palaces, bustling bazaars, and the flavours of Rajasthan.</p>
+                                <a href="booking.html" class="explore-link mt-auto pt-2">Explore Jaipur <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card destination-card h-100">
+                            <img src="assets/images/pexels-kabita-darlami-2613403-16614143.jpg" class="card-img-top" alt="The Taj Mahal in Agra" loading="lazy">
+                            <div class="card-body d-flex flex-column">
+                                <span class="destination-type">Iconic landmarks</span>
+                                <h3 class="mt-2 mb-2">Agra</h3>
+                                <p>See the Taj Mahal at sunrise and discover the stories and architecture of the Mughal era.</p>
+                                <a href="booking.html" class="explore-link mt-auto pt-2">Explore Agra <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card destination-card h-100">
+                            <img src="assets/images/pexels-qaarif-9224421.jpg" class="card-img-top" alt="A dramatic mountain landscape" loading="lazy">
+                            <div class="card-body d-flex flex-column">
+                                <span class="destination-type">Mountain escape</span>
+                                <h3 class="mt-2 mb-2">The Himalayas</h3>
+                                <p>Take the scenic route to fresh mountain air, winding trails, and peaceful views above the clouds.</p>
+                                <a href="booking.html" class="explore-link mt-auto pt-2">Explore the Himalayas <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card destination-card h-100">
+                            <img src="assets/images/pexels-negativespace-34136.jpg" class="card-img-top" alt="Colourful architecture in an Indian city" loading="lazy">
+                            <div class="card-body d-flex flex-column">
+                                <span class="destination-type">City break</span>
+                                <h3 class="mt-2 mb-2">Mumbai</h3>
+                                <p>Feel the energy of the waterfront, catch a local train, and find something delicious around every corner.</p>
+                                <a href="booking.html" class="explore-link mt-auto pt-2">Explore Mumbai <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card destination-card h-100">
+                            <img src="assets/images/pexels-nikunj-khorava-1264875-37613801.jpg" class="card-img-top" alt="A scenic natural destination in India" loading="lazy">
+                            <div class="card-body d-flex flex-column">
+                                <span class="destination-type">Slow travel</span>
+                                <h3 class="mt-2 mb-2">Kerala</h3>
+                                <p>Unwind among palm-lined backwaters, lush green landscapes, and the easy rhythm of the south.</p>
+                                <a href="booking.html" class="explore-link mt-auto pt-2">Explore Kerala <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trip-cta py-5">
+            <div class="container py-lg-3 d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-4">
+                <div>
+                    <span class="section-kicker">Your next chapter awaits</span>
+                    <h2 class="section-heading h3 mt-2 mb-2">Ready to make the trip yours?</h2>
+                    <p class="section-intro mb-0">Choose a destination and we’ll help you get started.</p>
+                </div>
+                <a href="booking.html" class="btn btn-teal rounded-pill px-4 py-2 align-self-lg-center">Start planning <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4 pb-4">
+                <div class="col-lg-5 col-md-6">
+                    <a class="navbar-brand text-white fw-bold" href="index.html">
+                        <i class="fa-solid fa-plane-departure brand-mark me-2" aria-hidden="true"></i>ChaloChale
+                    </a>
+                    <p class="mt-3 mb-0 pe-lg-5">Thoughtful journeys, unforgettable places, and a little more wonder in every mile.</p>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h2 class="footer-heading">Explore</h2>
+                    <ul class="list-unstyled d-grid gap-2 mb-0">
+                        <li><a href="destination.html">Destinations</a></li>
+                        <li><a href="package.html">Packages</a></li>
+                        <li><a href="booking.html">Book a trip</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h2 class="footer-heading">ChaloChale</h2>
+                    <ul class="list-unstyled d-grid gap-2 mb-0">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="conatct.html">Contact us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h2 class="footer-heading">Follow the journey</h2>
+                    <div class="d-flex gap-2">
+                        <a class="social-link" href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                        <a class="social-link" href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                        <a class="social-link" href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-top border-light border-opacity-25 pt-3 d-flex flex-column flex-sm-row justify-content-between gap-2 small">
+                <span>&copy; 2026 ChaloChale. All rights reserved.</span>
+                <span>Made for curious travellers.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
